@@ -1,0 +1,6 @@
+pandas==3.0.1
+matplotlib==3.11.2
+ipython==9.19.1
+ipykernel==7.4.0
+jupyterlab==4.6.7
+nbconvert==7.17.2
